@@ -175,3 +175,33 @@ QPushButton {
     color: white;
 }
 ```
+---------------------
+## Example1:
+set stylesheet for btn object that is pushbutton:
+```cpp
+#btn {
+    background-color: rgb(125, 255, 65);
+    color: rgb(170, 0, 0);
+    border: 2px solid #4CAF50;
+    border-radius: 15px;
+}
+
+#btn:hover {
+    background-color: black;
+    border: 5px solid #45a049;
+}
+
+#btn:pressed {
+    background-color:yellow;
+    border: 1px solid #45a049;
+}
+```
+## Example2:
+set all pushbutton that is on a same group:
+click on group object and write this for stylesheet:
+```cpp
+QPushButton {
+    /* Styles for all QPushButton instances */
+	background-color: yellow;
+}
+```
