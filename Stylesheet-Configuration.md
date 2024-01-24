@@ -62,3 +62,116 @@ You can dynamically change the stylesheet at runtime by calling `setStyleSheet` 
 ```cpp
 button.setStyleSheet("background-color: blue; color: yellow;");
 ```
+----------------------------------
+
+Stylesheets in Qt support a variety of properties that you can use to customize the appearance of widgets. Below are some commonly used properties along with a brief explanation of each:    
+
+1- **Color Properties:**    
+
+`color:` Text color.    
+`background-color:` Background color.   
+`border-color:` Border color.   
+```cpp
+QPushButton {
+    color: white;
+    background-color: blue;
+    border-color: black;
+}
+```
+2- **Font Properties:**  
+
+`font-family:` Font family.   
+`font-size:` Font size.    
+`font-weight:` Font weight.   
+```cpp
+QLabel {
+    font-family: Arial;
+    font-size: 14px;
+    font-weight: bold;
+}
+```
+3- **Margin and Padding Properties:**   
+
+`margin:` Outer spacing.   
+`padding:` Inner spacing.  
+```cpp
+QWidget {
+    margin: 10px;
+    padding: 5px;
+}
+```
+4- **Border Properties:**    
+
+`border:` Combination of border-width, border-style, and border-color.   
+`border-width:` Border width.   
+`border-style:` Border style (e.g., solid, dashed).   
+`border-radius:` Border radius for rounded corners.  
+```cpp
+QPushButton {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+```
+5- **Size Properties:**
+
+`width:` Width of the widget.   
+`height:` Height of the widget.    
+```cpp
+QLineEdit {
+    width: 200px;
+    height: 30px;
+}
+```
+6- **Alignment Properties:**  
+
+`text-align:` Horizontal text alignment.   
+`vertical-align:` Vertical text alignment.      
+```cpp
+QLabel {
+    text-align: center;
+    vertical-align: middle;
+}
+```
+7- **Visibility and Opacity Properties:**   
+
+`visibility:` Show or hide the widget.   
+`opacity:` Opacity level.   
+```cpp
+QProgressBar {
+    visibility: hidden;
+    opacity: 0.7;
+}
+```
+8- **Background Image:**   
+
+`background-image:` URL of the background image.
+```cpp
+QWidget {
+    background-image: url('background.jpg');
+}
+```
+9- **Pseudo-States:**   
+
+`:hover:` Mouse-over state.  
+`:pressed:` Mouse-pressed state.   
+`:checked:` Checked state for checkable widgets.  
+`:disabled:` Disabled state.      
+```cpp
+QPushButton:hover {
+    background-color: lightblue;
+}
+
+QCheckBox:checked {
+    color: green;
+}
+```
+10- **Combining Properties:**   
+
+Multiple properties can be combined into a single rule.   
+```cpp
+QPushButton {
+    background: lightcoral;
+    border: 1px solid darkred;
+    color: white;
+}
+```
